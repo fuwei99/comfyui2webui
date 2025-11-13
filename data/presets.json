@@ -1,0 +1,22 @@
+{
+    "None": {
+        "positive": "",
+        "negative": ""
+    },
+    "\u2728 \u63a8\u8350\u98ce\u683c": {
+        "positive": "best quality, very aesthetic, highres, absurdres, sensitive",
+        "negative": "lowres, (bad), bad feet, text, error, fewer, extra, missing, worst quality, jpeg artifacts, low quality, watermark, unfinished, displeasing, oldest, early, chromatic aberration, signature, artistic error, username, scan, [abstract], english text, shiny_skin"
+    },
+    "\ud83c\udfa8 \u52a8\u6f2b\u98ce\u683c": {
+        "positive": "masterpiece, best quality, anime, 1girl, beautiful detailed eyes, detailed face",
+        "negative": "photorealistic, 3d, extra limbs, bad anatomy, ugly, deformed"
+    },
+    "\ud83d\udcf8 \u5199\u5b9e\u98ce\u683c": {
+        "positive": "photorealistic, high quality, detailed, professional photography",
+        "negative": "anime, cartoon, drawing, painting, sketch"
+    },
+    "\u2728 \u676f\u9762\u98ce\u683c": {
+        "positive": "best quality, very aesthetic, highres, absurdres, (sensitive), (male_only:1.6), (male_focus:1.3), (artist:beitemian:1.5)",
+        "negative": "(woman:1.5), (girl:1.5), (female:1.6), (femboy:1.6), (pussy:1.8), (vagina:1.8),  (breasts:1.8), (boobs:1.8), (feminine:1.2), lowres, (bad), bad feet, text, error, fewer, extra, missing, worst quality, jpeg artifacts, low quality, watermark, unfinished, displeasing, oldest, early, chromatic aberration, signature, artistic error, username, scan, [abstract], english text, shiny_skin"
+    }
+}

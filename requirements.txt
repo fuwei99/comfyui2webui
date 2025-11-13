@@ -1,0 +1,6 @@
+gradio==4.44.1
+websocket-client
+Pillow
+fastapi
+uvicorn
+huggingface-hub<0.20.0

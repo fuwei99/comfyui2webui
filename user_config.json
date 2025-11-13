@@ -1,0 +1,19 @@
+{
+    "server_address": "https://15ibfgkubo-8188.cnb.run",
+    "model": "il/WAI_NSFW-illustrious-SDXL_v15.safetensors",
+    "sampler": "euler",
+    "scheduler": "simple",
+    "steps": 30,
+    "cfg": 6.0,
+    "width": 768,
+    "height": 1280,
+    "batch_size": 1,
+    "batch_count": 1,
+    "seed": 757831338432565,
+    "after_generate": "randomize",
+    "positive_prefix": "",
+    "negative_prefix": "",
+    "positive_prompt": "best quality,very aesthetic,highres,absurdres,sensitive,A girl dressed in a maid costume with a personality, kneeling in front of her master\uff0c",
+    "negative_prompt": "lowres,(bad),bad feet,text,error,fewer,extra,missing,worst quality,jpeg artifacts,low quality,watermark,unfinished,displeasing,oldest,early,chromatic aberration,signature,artistic error,username,scan,[abstract],english text,shiny_skin,",
+    "preset_name": "None"
+}
