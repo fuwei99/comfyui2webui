@@ -1,6 +1,6 @@
-gradio==5.49.1
+gradio==5.47.2
 websocket-client
 Pillow
 fastapi
 uvicorn
-huggingface-hub<0.20.0
+
